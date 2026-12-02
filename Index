@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+            <meta charset="UTF_8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>Convricor Seguridad</title>
+            <!--link to styling sheet-->
+            <link rel="stylesheet" href="styleconvri.css">  
+    </head>
+
+        <!--Sticky navigation menu-->
+        <nav class="sticky-menu"></nav>
+        <!--Left side logo-->
+        <div class="logo">
+            <img src="" alt="convricorlogo">
+        </div>
+
+        <!--Menu tabs-->
+        <ul class="nav-tabs">
+            <li><a href="">Sector Residencial</a></li>
+            <li><a href="">Sector Empresarial</a</li>
+            <li><a href="">Escoltas efectivos</a</li>
+            <li><a href="">Consultoria e investigación</a</li>
+        </ul>
+    </nav>
+
+    <!--Main Parallax page-->
+    <main class="content">
+        
+    </main>
+
+<body>
+</body>
+</html>
