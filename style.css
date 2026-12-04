@@ -1,0 +1,85 @@
+/* Reset default margings and padding */
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+}
+
+body {
+    background-color:#f4f7f6;
+    color: #333;
+    line-height: 1.6;
+}
+
+/*menu*/
+.sticky-menu{
+    position:sticky;
+    top: 0;
+    display: flex;
+    justify-content: space-between
+    align-items: center;
+    background-color: #ffffff;
+    padding: 15px 40px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    z-index: 1000; /* Ensures the menu stays on top of other content */
+    border-bottom: 1px solid #eaeaea;
+}
+/*logo /image placeholder */
+.logo-img {
+    height: 40px;
+    width: auto;
+    display: block;
+}
+
+/*navigation tabs container */
+.nav-tabs {
+    display: flex;
+    list-style: none;
+    gap: 30ox;
+}
+
+/*individual tab links */
+.nav-tabs li a {
+    text-decoration: none;
+    color: #555;
+    font-weight: 600;
+    font-size: 16px;
+    padding: 8px 4px;
+    position: relative;
+    transition: color 0.3 s ease;
+}
+
+/* Hover effect for tabs */
+.nav-tabs li a:hover {
+    color: #007bff;
+}
+
+.nav-tabs li a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 0;
+    left: 0;
+    background-color: #007bff;
+    transition: width 0.3s ease;
+}
+
+/*---Dummy content*/
+.content {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.content h2 {
+    margin-bottom: 20px;
+    color: #007bff
+}
+
+.content p {
+    margin-bottom: 20px;
+    font-size: 18px;
+}
+
