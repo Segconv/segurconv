@@ -3,7 +3,7 @@
     margin:0;
     padding: 0;
     box-sizing: border-box;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
 body {
@@ -17,7 +17,7 @@ body {
     position:sticky;
     top: 0;
     display: flex;
-    justify-content: space-between
+    justify-content: space-between;
     align-items: center;
     background-color: #ffffff;
     padding: 15px 40px;
@@ -36,7 +36,7 @@ body {
 .nav-tabs {
     display: flex;
     list-style: none;
-    gap: 30ox;
+    gap: 30px;
 }
 
 /*individual tab links */
@@ -47,7 +47,7 @@ body {
     font-size: 16px;
     padding: 8px 4px;
     position: relative;
-    transition: color 0.3 s ease;
+    transition: color 0.3s ease;
 }
 
 /* Hover effect for tabs */
@@ -75,7 +75,7 @@ body {
 
 .content h2 {
     margin-bottom: 20px;
-    color: #007bff
+    color: #007bff;
 }
 
 .content p {
