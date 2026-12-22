@@ -83,3 +83,20 @@ body {
     font-size: 18px;
 }
 
+/* --- utilities */
+.text-gradient {
+    background: linear-gradient(90deg, var(--primary), #dfba47);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+/* BLOCK 1 HERO */
+.block-hero {
+    position: relative;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    overflow: hidden;
+}
